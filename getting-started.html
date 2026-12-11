@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started — VØLD® Brand Standards</title>
+<meta name="description" content="Run the VØLD® brand standards site locally, add a page, and publish. No build step, no dependencies.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 56'%3E%3Crect width='44' height='56' fill='%23F6F4EF'/%3E%3Cpath d='M30 0 L12 56 H26 L44 0 Z' fill='%230B0B0B'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="hdr">
+  <a class="hdr__brand" href="index.html">
+    <svg viewBox="0 0 44 56" aria-hidden="true"><path d="M30 0 L12 56 H26 L44 0 Z" fill="currentColor"/></svg>
+    <b>VØLD<sup style="font-size:8px;vertical-align:super">®</sup></b>
+    <span>Brand Standards</span>
+  </a>
+  <div class="hdr__crumb">Brand Standards <span aria-hidden="true">/</span> <b>Getting started</b></div>
+  <div class="hdr__tools">
+    <a class="hbtn hbtn--accent" href="brand/index.html">Manual Sheet <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12 L12 4 M6 4 h6 v6"/></svg></a>
+    <button class="hbtn hbtn--icon" id="railToggle" aria-expanded="false" aria-controls="rail" aria-label="Toggle navigation">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 5h12M2 11h12"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="rail" id="rail" aria-label="Documentation">
+    <div class="rail__group">
+      <p class="rail__label">00 — Overview</p>
+      <ul>
+        <li><a href="index.html"><span class="n">·</span>Introduction</a></li>
+        <li><a href="getting-started.html" aria-current="page"><span class="n">·</span>Getting started</a></li>
+      </ul>
+    </div>
+    <div class="rail__group">
+      <p class="rail__label">Identity Standards</p>
+      <ul>
+        <li><a href="logo.html"><span class="n">01</span>Logo construction</a></li>
+        <li><a href="color.html"><span class="n">02</span>Color palette</a></li>
+        <li><a href="typography.html"><span class="n">03</span>Typography</a></li>
+        <li><a href="label.html"><span class="n">04</span>Woven neck label</a></li>
+      </ul>
+    </div>
+    <div class="rail__group">
+      <p class="rail__label">Reference</p>
+      <ul>
+        <li><a href="brand/index.html"><span class="n">05</span>Manual sheet ↗</a></li>
+        <li><a href="https://github.com/logansolamanhermes/vold"><span class="n">06</span>Repository ↗</a></li>
+      </ul>
+    </div>
+    <div class="rail__foot">
+      <dt>Edition</dt><dd>01</dd>
+      <dt>Status</dt><dd><a href="#status">Draft</a></dd>
+      <dt>Updated</dt><dd>11.12.2026</dd>
+    </div>
+  </nav>
+
+  <div class="main">
+    <article class="doc" id="content">
+      <div class="doc__head">
+        <p class="doc__eyebrow"><span class="dot"></span> Overview / Setup</p>
+        <h1>Getting started</h1>
+        <p class="doc__lede">Nine files, no build step, no dependencies. Open <code>index.html</code> and the manual runs — the same files that GitHub Pages serves.</p>
+      </div>
+
+      <h2 id="run">Run it locally</h2>
+      <p>Any static server works. From the repository root:</p>
+
+      <div class="code">
+        <div class="code__bar"><span>shell</span><button class="hbtn" data-copy type="button" aria-label="Copy command">Copy</button></div>
+<pre><span class="c"># serve the manual on :8000</span>
+python3 -m http.server 8000
+
+<span class="c"># then open</span>
+open http://localhost:8000/</pre>
+      </div>
+
+      <p>Opening <code>index.html</code> directly with <code>file://</code> also works; the only difference is that relative URLs resolve from the filesystem rather than a server root.</p>
+
+      <h2 id="structure">Repository structure</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Path</th><th>Role</th></tr></thead>
+          <tbody>
+            <tr><td><code>index.html</code></td><td>Introduction — the light standards shell</td></tr>
+            <tr><td><code>getting-started.html</code></td><td>This page</td></tr>
+            <tr><td><code>logo.html</code> … <code>label.html</code></td><td>Sections 01–04 of the standards</td></tr>
+            <tr><td><code>brand/index.html</code></td><td>Dark manual sheet — all four plates, print-faithful</td></tr>
+            <tr><td><code>assets/css/base.css</code></td><td>Tokens, reset, utilities</td></tr>
+            <tr><td><code>assets/css/docs.css</code></td><td>Light documentation shell</td></tr>
+            <tr><td><code>assets/css/brand.css</code></td><td>Dark manual sheet</td></tr>
+            <tr><td><code>assets/js/docs.js</code></td><td>Rail toggle, scroll spy, copy buttons</td></tr>
+            <tr><td><code>404.html</code></td><td>Fallback page for GitHub Pages</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout--muted">
+        <span class="callout__label">No build step</span>
+        <p>There is no bundler, no framework runtime and no npm install. CSS and JS are plain files linked from each document. Adding content means adding markup, not compiling it.</p>
+      </div>
+
+      <h2 id="add-page">Add a page</h2>
+      <ol>
+        <li>Copy any existing section file — <code>logo.html</code> is the cleanest template.</li>
+        <li>Rename it, then change the <code>&lt;title&gt;</code>, the <code>.hdr__crumb</code> label, the <code>.doc__head</code> block, and the <code>.docnav</code> pair at the bottom.</li>
+        <li>Move <code>aria-current="page"</code> in the rail to the new item, and add a matching <code>&lt;li&gt;</code> to every page's rail (the rail is duplicated per document — there is no template engine).</li>
+        <li>Add the page's <code>h2</code> ids to its <code>.toc</code> list so the on-page index tracks them.</li>
+      </ol>
+
+      <p>Because the rail is repeated in each file, a link added to one page must be added to all of them. That duplication is the cost of shipping pure HTML; a find-and-replace across <code>*.html</code> covers it in one pass.</p>
+
+      <h2 id="tokens">Change the system</h2>
+      <p>Every color, space and type size is a custom property in <code>assets/css/base.css</code>. Restyling the whole manual is a single block edit:</p>
+
+      <div class="code">
+        <div class="code__bar"><span>assets/css/base.css</span><button class="hbtn" data-copy type="button" aria-label="Copy CSS variables">Copy</button></div>
+<pre><span class="k">:root</span> {
+  <span class="p">--ink</span>:    #0B0B0B;  <span class="c">/* Glacial Black */</span>
+  <span class="p">--slate</span>:  #5A626A;  <span class="c">/* Storm Slate   */</span>
+  <span class="p">--signal</span>: #FF4500;  <span class="c">/* Signal Orange */</span>
+  <span class="p">--paper</span>:  #F6F4EF;  <span class="c">/* archival stock */</span>
+  <span class="p">--sans</span>:   <span class="s">"Neue Haas Grotesk Text Pro"</span>, <span class="s">"Helvetica Neue"</span>, Arial, sans-serif;
+}</pre>
+      </div>
+
+      <h2 id="type">Typeface fallback</h2>
+      <p>Neue Haas Grotesk is licensed and not distributed with this repository. The stack falls back to Helvetica Neue, then Arial, then the system sans. On Linux servers without Helvetica, Arial metrics are substituted — acceptable for review, not for print. Supply licensed <code>.woff2</code> files in <code>assets/fonts/</code> and add an <code>@font-face</code> block before any print run.</p>
+
+      <h2 id="deploy">Publish</h2>
+      <p>The site is served from the <code>main</code> branch root by GitHub Pages. Push, and the live manual updates within a minute — there is no workflow, artifact or build job to watch.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Setting</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td><code>main</code> / <code>/</code> (root)</td></tr>
+            <tr><td>Build type</td><td>Legacy — branch deploy</td></tr>
+            <tr><td>Live URL</td><td><code>https://logansolamanhermes.github.io/vold/</code></td></tr>
+            <tr><td>HTTPS</td><td>Enforced</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="status">Status</h2>
+      <p><strong>Framework: complete.</strong> Shell, tokens, components, responsive behaviour and print stylesheet are in place and verified in-browser.</p>
+      <p><strong>Content: pending.</strong> Sections 01–04 hold outlines and construction studies. Copy, approved artwork, physical label specs and photography are still to come — see each section's <em>Open items</em> list.</p>
+
+      <nav class="docnav" aria-label="Pagination">
+        <a href="index.html"><span>Previous</span><b>← Introduction</b></a>
+        <a href="logo.html"><span>Next</span><b>01 Logo construction →</b></a>
+      </nav>
+    </article>
+
+    <aside class="toc" aria-label="On this page">
+      <p class="toc__label">On this page</p>
+      <ul>
+        <li><a href="#run">Run it locally</a></li>
+        <li><a href="#structure">Repository structure</a></li>
+        <li><a href="#add-page">Add a page</a></li>
+        <li><a href="#tokens">Change the system</a></li>
+        <li><a href="#type">Typeface fallback</a></li>
+        <li><a href="#deploy">Publish</a></li>
+        <li><a href="#status">Status</a></li>
+      </ul>
+    </aside>
+  </div>
+</div>
+
+<script src="assets/js/docs.js" defer></script>
+</body>
+</html>
