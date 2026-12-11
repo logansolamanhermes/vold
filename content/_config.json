@@ -1,0 +1,102 @@
+{
+  "title": "V\u00d8LD\u00ae Brand Identity Guidelines",
+  "mantra": "SEALED.",
+  "version": "SYSTEM v1.0",
+  "copyright": "2026 V\u00d8LD\u00ae. All geometry reserved.",
+  "editBase": "https://github.com/logansolamanhermes/vold/edit/main/content/",
+  "feedback": "https://github.com/logansolamanhermes/vold/issues/new?labels=feedback",
+  "header": [
+    {
+      "label": "About",
+      "href": "01-brand-mission.html"
+    },
+    {
+      "label": "Contact",
+      "href": "mailto:brand@vold.example"
+    }
+  ],
+  "socials": [
+    {
+      "icon": "github",
+      "href": "https://github.com/logansolamanhermes/vold",
+      "label": "GitHub"
+    },
+    {
+      "icon": "discord",
+      "href": "https://discord.com",
+      "label": "Discord"
+    }
+  ],
+  "nav": [
+    {
+      "num": "00",
+      "title": "Overview & Contents",
+      "slug": "index",
+      "href": "index.html",
+      "group": "System Architecture"
+    },
+    {
+      "num": "01",
+      "title": "Brand Mission & Behavior",
+      "slug": "01-brand-mission",
+      "href": "01-brand-mission.html",
+      "group": "Doctrine"
+    },
+    {
+      "num": "02",
+      "title": "Logo & The Slash Icon",
+      "slug": "02-logo-slash",
+      "href": "02-logo-slash.html",
+      "group": "Doctrine"
+    },
+    {
+      "num": "03",
+      "title": "Graphic Ingredients",
+      "slug": "03-graphic-ingredients",
+      "href": "03-graphic-ingredients.html",
+      "group": "Visual System"
+    },
+    {
+      "num": "04",
+      "title": "Typography & Hierarchy",
+      "slug": "04-typography",
+      "href": "04-typography.html",
+      "group": "Visual System"
+    },
+    {
+      "num": "05",
+      "title": "Color & Brand Volume",
+      "slug": "05-color-volume",
+      "href": "05-color-volume.html",
+      "group": "Visual System"
+    },
+    {
+      "num": "06",
+      "title": "Photography & Art Direction",
+      "slug": "06-photography",
+      "href": "06-photography.html",
+      "group": "Art Direction"
+    },
+    {
+      "num": "07",
+      "title": "Motion & Broadcast",
+      "slug": "07-motion-broadcast",
+      "href": "07-motion-broadcast.html",
+      "group": "Art Direction"
+    },
+    {
+      "num": "08",
+      "title": "Apparel & Labeling",
+      "slug": "08-apparel-labeling",
+      "href": "08-apparel-labeling.html",
+      "group": "Production"
+    },
+    {
+      "num": "09",
+      "title": "Digital, Social & Co-Branding",
+      "slug": "09-digital-social",
+      "href": "09-digital-social.html",
+      "group": "Production"
+    }
+  ]
+}
