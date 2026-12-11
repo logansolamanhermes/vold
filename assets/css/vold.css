@@ -677,3 +677,18 @@ pre code { color: inherit; background: none; border: 0; padding: 0; white-space:
   body { background: #fff; color: #000; }
   .article h2 { page-break-after: avoid; }
 }
+
+/* --- register thumbnails (v1.3) ---------------------------------------- */
+/* Wherever a file is named in a table — e.g. the Artwork Register — the
+   real image is embedded, with the filename kept as a small caption. */
+table img.thumb {
+  display: block; max-width: 240px; width: 100%; height: auto;
+  border: 1px solid var(--line); border-radius: 4px;
+  background: var(--bg-sunken);
+}
+table a.thumblink { display: block; }
+table td .thumbname {
+  display: block; margin-top: 6px;
+  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.04em;
+  color: var(--fg-faint); word-break: break-all;
+}

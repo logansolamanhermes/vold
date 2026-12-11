@@ -22,7 +22,11 @@ headings, paragraphs, unordered/ordered lists, GFM tables, blockquotes,
 inline **bold**, *italic* and `code`, [text](url) links, and raw HTML
 blocks (passed through verbatim). <div class="figslot" data-asset="X">
 is replaced at build time by <img src="assets/img/X"> when that file
-exists in assets/img/; otherwise the placeholder div is kept.
+exists in assets/img/; otherwise the placeholder div is kept. A table
+cell that names exactly one image file in assets/img/ (the Artwork
+Register) is rendered as a linked thumbnail <img> of that file, with
+the filename kept as a small caption underneath — a filename is never
+shown on its own where an image can be shown instead.
 """
 import html as _html
 import json
@@ -133,6 +137,23 @@ def _figslots(html_block: str) -> str:
     )
 
 
+def _asset_cell(cell: str) -> str:
+    """If a table cell is exactly one image filename in assets/img/,
+    render it as a linked thumbnail plus the filename as caption."""
+    m = re.fullmatch(r"`([^`]+\.(?:svg|jpg|jpeg|png))`", cell.strip())
+    if not m:
+        return None
+    name = m.group(1)
+    if not (ROOT / "assets" / "img" / name).exists():
+        return None
+    return (
+        f'<a class="thumblink" href="assets/img/{name}">'
+        f'<img class="thumb" src="assets/img/{name}" alt="{name}"'
+        f' loading="lazy" decoding="async"></a>'
+        f'<span class="thumbname"><code>{name}</code></span>'
+    )
+
+
 def _table_cells(line: str):
     cells = [c.strip() for c in line.strip().strip("|").split("|")]
     return cells
@@ -191,10 +212,15 @@ def md_to_html(body: str) -> str:
             th = "".join(
                 f"<th{a}>{inline(c)}</th>" for c, a in zip(header, aligns)
             )
+
+            def _cell(c):
+                thumb = _asset_cell(c)
+                return thumb if thumb is not None else inline(c)
+
             tr = "".join(
                 "<tr>"
                 + "".join(
-                    f"<td{a}>{inline(c)}</td>"
+                    f"<td{a}>{_cell(c)}</td>"
                     for c, a in zip(row, aligns)
                 )
                 + "</tr>"
