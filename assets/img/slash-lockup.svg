@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
+<rect width="1600" height="500" fill="#F5F3EC"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF4500">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
+<rect x="217" y="86" width="929" height="330" fill="none" stroke="#9A978D" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="217" y="78" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#9A978D" text-anchor="start" font-weight="400">CLEAR SPACE — 1 SLASH-HEIGHT</text>
+<polygon points="439,196 459,196 349,306 329,306" fill="#0B0B0B"/>
+<text textLength="480" lengthAdjust="spacingAndGlyphs" x="520" y="312" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="170" letter-spacing="-3" fill="#0B0B0B" text-anchor="start" font-weight="700">VØLD</text>
+<text x="1016" y="222" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" fill="#0B0B0B">®</text>
+<line x1="459" y1="345" x2="520" y2="345" stroke="#FF4500" stroke-width="2"/><line x1="459" y1="339" x2="459" y2="351" stroke="#FF4500" stroke-width="2"/><line x1="520" y1="339" x2="520" y2="351" stroke="#FF4500" stroke-width="2"/>
+<text x="490" y="372" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#FF4500" text-anchor="middle" font-weight="400">0.5X</text>
+<line x1="300" y1="196" x2="300" y2="306" stroke="#FF4500" stroke-width="2"/><line x1="294" y1="196" x2="306" y2="196" stroke="#FF4500" stroke-width="2"/><line x1="294" y1="306" x2="306" y2="306" stroke="#FF4500" stroke-width="2"/>
+<text x="278" y="251" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#FF4500" text-anchor="middle" transform="rotate(-90 278 251)">0.9X = SLASH HEIGHT</text>
+<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A626A" text-anchor="start" font-weight="400">SLASH 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · MIN. 16 PX / 6 MM</text>
+</svg>
