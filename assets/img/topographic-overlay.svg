@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#F5F3EC"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF4500">FIG 03.2 — TOPOGRAPHIC OVERLAY · CONTOUR SPECIMEN</text>
+<path d="M 64,202 L 128,218 L 192,226 L 256,224 L 320,215 L 384,204 L 448,196 L 512,192 L 576,193 L 640,194 L 704,193 L 768,185 L 832,171 L 896,153 L 960,136 L 1024,126 L 1088,125 L 1152,136 L 1216,153 L 1280,174 L 1344,191 L 1408,201 L 1472,204 L 1536,202" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<path d="M 64,303 L 128,301 L 192,290 L 256,275 L 320,260 L 384,251 L 448,247 L 512,247 L 576,247 L 640,244 L 704,235 L 768,223 L 832,209 L 896,200 L 960,200 L 1024,209 L 1088,228 L 1152,250 L 1216,270 L 1280,284 L 1344,289 L 1408,286 L 1472,279 L 1536,272" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<path d="M 64,361 L 128,343 L 192,324 L 256,309 L 320,301 L 384,299 L 448,302 L 512,303 L 576,302 L 640,295 L 704,287 L 768,280 L 832,279 L 896,287 L 960,304 L 1024,326 L 1088,348 L 1152,363 L 1216,369 L 1280,366 L 1344,355 L 1408,343 L 1472,333 L 1536,327" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<path d="M 64,387 L 128,368 L 192,357 L 256,354 L 320,358 L 384,365 L 448,370 L 512,370 L 576,367 L 640,363 L 704,362 L 768,369 L 832,382 L 896,402 L 960,423 L 1024,438 L 1088,445 L 1152,441 L 1216,428 L 1280,411 L 1344,396 L 1408,385 L 1472,380 L 1536,380" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<path d="M 64,416 L 128,412 L 192,418 L 256,428 L 320,440 L 384,447 L 448,450 L 512,449 L 576,449 L 640,452 L 704,461 L 768,477 L 832,494 L 896,509 L 960,515 L 1024,511 L 1088,498 L 1152,478 L 1216,458 L 1280,442 L 1344,434 L 1408,433 L 1472,437 L 1536,440" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<path d="M 64,482 L 128,495 L 192,512 L 256,526 L 320,534 L 384,537 L 448,536 L 512,536 L 576,540 L 640,549 L 704,562 L 768,574 L 832,580 L 896,577 L 960,563 L 1024,543 L 1088,520 L 1152,502 L 1216,491 L 1280,489 L 1344,495 L 1408,503 L 1472,510 L 1536,513" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<path d="M 64,585 L 128,604 L 192,617 L 256,623 L 320,623 L 384,620 L 448,618 L 512,620 L 576,627 L 640,635 L 704,639 L 768,637 L 832,625 L 896,606 L 960,584 L 1024,564 L 1088,552 L 1152,550 L 1216,557 L 1280,569 L 1344,582 L 1408,592 L 1472,596 L 1536,596" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<path d="M 64,699 L 128,707 L 192,707 L 256,701 L 320,694 L 384,689 L 448,689 L 512,692 L 576,695 L 640,694 L 704,685 L 768,669 L 832,649 L 896,630 L 960,617 L 1024,615 L 1088,623 L 1152,638 L 1216,656 L 1280,671 L 1344,680 L 1408,683 L 1472,682 L 1536,681" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<path d="M 64,788 L 128,780 L 192,768 L 256,756 L 320,749 L 384,747 L 448,748 L 512,748 L 576,743 L 640,732 L 704,716 L 768,700 L 832,688 L 896,685 L 960,693 L 1024,710 L 1088,731 L 1152,750 L 1216,764 L 1280,769 L 1344,768 L 1408,764 L 1472,760 L 1536,761" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<ellipse cx="1150" cy="650" rx="120" ry="55" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<ellipse cx="1150" cy="650" rx="175" ry="83" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<ellipse cx="1150" cy="650" rx="230" ry="111" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<ellipse cx="1150" cy="650" rx="285" ry="139" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<ellipse cx="1150" cy="650" rx="340" ry="167" fill="none" stroke="#0B0B0B" stroke-width="1" opacity="0.12"/>
+<circle cx="800" cy="300" r="90" fill="#F5F3EC" stroke="#0B0B0B" stroke-width="1" stroke-dasharray="5 4"/>
+<polygon points="829,255 845,255 755,345 739,345" fill="#0B0B0B"/>
+<text x="800" y="420" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#0B0B0B" text-anchor="middle" font-weight="400">CLEAR FIELD — 1 SLASH-HEIGHT</text>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A626A" text-anchor="start" font-weight="400">0.5 PT GLACIAL BLACK HAIRLINES · 10–14% OPACITY · NO ISLAND SMALLER THAN A SLASH-HEIGHT · CONTOURS BEHIND TYPE</text>
+</svg>
