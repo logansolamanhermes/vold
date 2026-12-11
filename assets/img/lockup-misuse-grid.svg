@@ -1,36 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
-<rect width="1600" height="900" fill="#F5F3EC"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF4500">FIG 02.3 — LOCKUP MISUSE · SIX VIOLATIONS</text>
-<rect x="64" y="88" width="480" height="360" fill="#FBFAF6" stroke="#0B0B0B" stroke-width="1"/>
-<rect x="64" y="88" width="72" height="10" fill="#FF4500"/>
-<g transform="rotate(8 304 238)"><polygon points="222,204 234,204 166,272 154,272" fill="#0B0B0B"/><text x="244" y="254" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#0B0B0B">VØLD</text></g>
-<text x="80" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0B0B0B" text-anchor="start" font-weight="400">1 · tilt (8°)</text>
-<rect x="576" y="88" width="480" height="360" fill="#FBFAF6" stroke="#0B0B0B" stroke-width="1"/>
-<rect x="576" y="88" width="72" height="10" fill="#FF4500"/>
-<g transform="translate(666 218) scale(1.3 1)"><polygon points="43,0 55,0 -13,68 -25,68" fill="#0B0B0B"/><text x="100" y="34" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="40" letter-spacing="-1.2" font-weight="700" fill="#0B0B0B">VØLD</text></g>
-<text x="592" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0B0B0B" text-anchor="start" font-weight="400">2 · horizontal stretch</text>
-<rect x="1088" y="88" width="480" height="360" fill="#FBFAF6" stroke="#0B0B0B" stroke-width="1"/>
-<rect x="1088" y="88" width="72" height="10" fill="#FF4500"/>
-<polygon points="1248,212 1260,212 1192,280 1180,280" fill="#C9C5B6"/>
-<polygon points="1246,204 1258,204 1190,272 1178,272" fill="#0B0B0B"/>
-<text x="1268" y="254" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#0B0B0B">VØLD</text>
-<text x="1104" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0B0B0B" text-anchor="start" font-weight="400">3 · drop shadow</text>
-<rect x="64" y="480" width="480" height="360" fill="#FBFAF6" stroke="#0B0B0B" stroke-width="1"/>
-<rect x="64" y="480" width="72" height="10" fill="#FF4500"/>
-<polygon points="113,600 124,600 64,660 53,660" fill="#0B0B0B"/>
-<text x="179" y="644" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="38" letter-spacing="-1.1" font-weight="700" fill="#0B0B0B">VØLD</text><text x="364" y="644" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="38" fill="#5A626A">Warm</text>
-<text x="80" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0B0B0B" text-anchor="start" font-weight="400">4 · next to the word “warm”</text>
-<rect x="576" y="480" width="480" height="360" fill="#FBFAF6" stroke="#0B0B0B" stroke-width="1"/>
-<rect x="576" y="480" width="72" height="10" fill="#FF4500"/>
-<polygon points="655,576 660,576 632,604 627,604" fill="#0B0B0B"/>
-<text x="676" y="598" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#0B0B0B">SEALED</text>
-<polygon points="655,626 660,626 632,654 627,654" fill="#0B0B0B"/>
-<text x="676" y="648" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#0B0B0B">MEASURED</text>
-<text x="646" y="700" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#5A626A">BULLET USE — PROHIBITED</text>
-<text x="592" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0B0B0B" text-anchor="start" font-weight="400">5 · used as a bullet point</text>
-<rect x="1088" y="480" width="480" height="360" fill="#FBFAF6" stroke="#0B0B0B" stroke-width="1"/>
-<rect x="1088" y="480" width="72" height="10" fill="#FF4500"/>
-<polygon points="1246,596 1258,596 1190,664 1178,664" fill="#FF4500"/>
-<text x="1268" y="646" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#FF4500">VØLD</text>
-<text x="1104" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0B0B0B" text-anchor="start" font-weight="400">6 · re-coloured signal orange</text>
+<rect width="1600" height="900" fill="#0B0B0B"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF4500">FIG 02.3 — LOCKUP MISUSE · SIX VIOLATIONS</text>
+<rect x="64" y="88" width="480" height="360" fill="#161513" stroke="#3A3833" stroke-width="1"/><rect x="64" y="88" width="480" height="8" fill="#FF4500"/>
+<g transform="rotate(8 304 238)"><polygon points="258,203.0 270,203.0 200,273 188,273" fill="#F5F3EC"/><text x="284" y="256" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" fill="#F5F3EC">VØLD</text></g>
+<g stroke="#B3402E" stroke-width="5" stroke-linecap="square"><line x1="492" y1="104" x2="528" y2="140"/><line x1="528" y1="104" x2="492" y2="140"/></g>
+<text x="80" y="430" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#F5F3EC" text-anchor="start" font-weight="400">1 · TILT (8°)</text>
+<rect x="576" y="88" width="480" height="360" fill="#161513" stroke="#3A3833" stroke-width="1"/><rect x="576" y="88" width="480" height="8" fill="#FF4500"/>
+<g transform="translate(666 218) scale(1.35 1)"><polygon points="54,1.0 66,1.0 -2,69 -14,69" fill="#F5F3EC"/><text x="110" y="50" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#F5F3EC">VØLD</text></g>
+<g stroke="#B3402E" stroke-width="5" stroke-linecap="square"><line x1="1004" y1="104" x2="1040" y2="140"/><line x1="1040" y1="104" x2="1004" y2="140"/></g>
+<text x="592" y="430" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#F5F3EC" text-anchor="start" font-weight="400">2 · HORIZONTAL STRETCH</text>
+<rect x="1088" y="88" width="480" height="360" fill="#161513" stroke="#3A3833" stroke-width="1"/><rect x="1088" y="88" width="480" height="8" fill="#FF4500"/>
+<polygon points="1282,212.0 1294,212.0 1226,280 1214,280" fill="#9A978D"/>
+<polygon points="1282,204.0 1294,204.0 1226,272 1214,272" fill="#F5F3EC"/>
+<text x="1308" y="256" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" fill="#F5F3EC">VØLD</text>
+<g stroke="#B3402E" stroke-width="5" stroke-linecap="square"><line x1="1516" y1="104" x2="1552" y2="140"/><line x1="1552" y1="104" x2="1516" y2="140"/></g>
+<text x="1104" y="430" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#F5F3EC" text-anchor="start" font-weight="400">3 · DROP SHADOW</text>
+<rect x="64" y="480" width="480" height="360" fill="#161513" stroke="#3A3833" stroke-width="1"/><rect x="64" y="480" width="480" height="8" fill="#FF4500"/>
+<polygon points="149,600.0 159,600.0 99,660 89,660" fill="#F5F3EC"/>
+<text x="194" y="644" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" fill="#F5F3EC">VØLD</text><text x="344" y="644" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="36" fill="#9A978D">Warm</text>
+<g stroke="#B3402E" stroke-width="5" stroke-linecap="square"><line x1="492" y1="496" x2="528" y2="532"/><line x1="528" y1="496" x2="492" y2="532"/></g>
+<text x="80" y="822" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#F5F3EC" text-anchor="start" font-weight="400">4 · NEXT TO THE WORD “WARM”</text>
+<rect x="576" y="480" width="480" height="360" fill="#161513" stroke="#3A3833" stroke-width="1"/><rect x="576" y="480" width="480" height="8" fill="#FF4500"/>
+<g transform="translate(636 590) scale(0.45) translate(-636 -590)"><polygon points="634,577.0 638,577.0 612,603 608,603" fill="#F5F3EC"/></g>
+<text x="686" y="600" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#F5F3EC">SEALED.</text>
+<g transform="translate(636 640) scale(0.45) translate(-636 -640)"><polygon points="634,627.0 638,627.0 612,653 608,653" fill="#F5F3EC"/></g>
+<text x="686" y="650" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#F5F3EC">MEASURED</text>
+<g stroke="#B3402E" stroke-width="5" stroke-linecap="square"><line x1="1004" y1="496" x2="1040" y2="532"/><line x1="1040" y1="496" x2="1004" y2="532"/></g>
+<text x="592" y="822" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#F5F3EC" text-anchor="start" font-weight="400">5 · USED AS A BULLET POINT</text>
+<rect x="1088" y="480" width="480" height="360" fill="#161513" stroke="#3A3833" stroke-width="1"/><rect x="1088" y="480" width="480" height="8" fill="#FF4500"/>
+<polygon points="1282,596.0 1294,596.0 1226,664 1214,664" fill="#FF4500"/>
+<text x="1308" y="648" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" fill="#FF4500">VØLD</text>
+<g stroke="#B3402E" stroke-width="5" stroke-linecap="square"><line x1="1516" y1="496" x2="1552" y2="532"/><line x1="1552" y1="496" x2="1516" y2="532"/></g>
+<text x="1104" y="822" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#F5F3EC" text-anchor="start" font-weight="400">6 · RE-COLOURED</text>
 </svg>

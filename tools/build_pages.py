@@ -32,6 +32,9 @@ import html as _html
 import json
 import pathlib
 import re
+from skeleton import apply_skeleton, add_venture_nav  # deep-skin v2.0 layout
+
+BRAND_SLUG = "vold"
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -51,7 +54,7 @@ PAGES = [
 CFG = {
     "title": "VØLD® Brand Identity Guidelines",
     "mantra": "SEALED.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v2.0",
     "copyright": "2026 VØLD®. All geometry reserved.",
     "editBase": "https://github.com/logansolamanhermes/vold/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/vold/issues/new?labels=feedback",
@@ -291,13 +294,16 @@ def render_page(slug, num, title, group, cfg, search_json):
         p_at = article.find("<p>", h1_end)
         if p_at != -1:
             article = article[:p_at] + '<p class="lede">' + article[p_at + 3:]
-    h1_text = _strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1))
+    # NOTE (11 Dec 2026): H1/TOC text comes out of md_to_html already entity-escaped
+    # (e.g. "&" -> "&amp;"), so unescape BEFORE _html.escape re-escapes it downstream,
+    # otherwise titles/crumbs render as "&amp;amp;" (double-escape bug found live 11 Dec 2026).
+    h1_text = _html.unescape(_strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1)))
     page_title = h1_text or meta.get("title", title)
 
     # TOC from h2/h3.
     toc_items = []
     for hm in re.finditer(r'<h([23]) id="([^"]+)">(.*?)</h[23]>', article, flags=re.S):
-        lvl, hid, inner = hm.group(1), hm.group(2), _strip_tags(hm.group(3))
+        lvl, hid, inner = hm.group(1), hm.group(2), _html.unescape(_strip_tags(hm.group(3)))
         toc_items.append(
             f'<li class="lvl{lvl}"><a href="#{hid}">{_html.escape(inner)}</a></li>'
         )
@@ -374,7 +380,7 @@ def render_page(slug, num, title, group, cfg, search_json):
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/vold.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='22,4 28,4 10,28 4,28' fill='%230b0b0b'/%3E%3C/svg%3E">
 </head>
@@ -452,6 +458,8 @@ def main():
     search_json = search_path.read_text(encoding="utf-8") if search_path.exists() else None
     for slug, num, title, group in PAGES:
         html = render_page(slug, num, title, group, CFG, search_json)
+        html = apply_skeleton(html, BRAND_SLUG)
+        html = add_venture_nav(html, BRAND_SLUG, slug)
         (ROOT / f"{slug}.html").write_text(html, encoding="utf-8")
     (ROOT / "content" / "_config.json").write_text(
         json.dumps(CFG, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"

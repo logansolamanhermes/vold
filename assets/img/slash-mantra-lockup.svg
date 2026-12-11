@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
-<rect width="1600" height="420" fill="#F5F3EC"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF4500">FIG 02.2 — MANTRA LOCKUP</text>
-<polygon points="322,164 335,164 261,238 248,238" fill="#0B0B0B"/>
-<text textLength="330" lengthAdjust="spacingAndGlyphs" x="376" y="242" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="114" letter-spacing="-3" fill="#0B0B0B" text-anchor="start" font-weight="700">VØLD</text>
-<text x="720" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" fill="#0B0B0B">®</text>
-<rect x="770" y="160" width="3" height="82" fill="#FF4500"/>
-<text x="771" y="300" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#FF4500" text-anchor="middle" font-weight="400">2 PT</text>
-<text x="812" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" letter-spacing="6.2" fill="#0B0B0B">SEALED.</text>
-<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A626A" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
+<rect width="1600" height="420" fill="#0B0B0B"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF4500">FIG 02.2 — MANTRA LOCKUP</text>
+<polygon points="290,155.0 310,155.0 200,265 180,265" fill="#F5F3EC"/>
+<text x="360" y="250" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="110" letter-spacing="-3" fill="#F5F3EC" text-anchor="start" font-weight="800">VØLD</text>
+<rect x="703" y="150" width="4" height="110" fill="#FF4500"/>
+<text x="743" y="235" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="46" letter-spacing="6" fill="#F5F3EC">SEALED.</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#9A978D" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
 </svg>

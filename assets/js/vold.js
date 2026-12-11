@@ -205,7 +205,8 @@
       setDrawer(!open);
     });
 
-    document.getElementById("sidebar").addEventListener("click", function (e) {
+    var _sb = document.getElementById("sidebar");
+    if (_sb) _sb.addEventListener("click", function (e) {
       if (e.target.closest("a")) setDrawer(false);
     });
 
