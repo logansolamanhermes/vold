@@ -62,10 +62,10 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 | Fig 03.2 | Graphic Ingredients | `topographic-overlay.svg` | done |
 | Fig 04.1 | Typography & Hierarchy | `type-specimen.svg` | done |
 | Fig 05.1 | Color & Brand Volume | `volume-tiers.svg` | done |
-| Fig 06.1a | Photography & Art Direction | `field-vs-studio.jpg` | reserved |
-| Fig 06.1b | Photography & Art Direction | `studio-reject.jpg` | reserved |
+| Fig 06.1a | Photography & Art Direction | `field-vs-studio.jpg` | done |
+| Fig 06.1b | Photography & Art Direction | `studio-reject.jpg` | done |
 | Fig 06.2 | Photography & Art Direction | `zdepth-framing.svg` | done |
-| Fig 06.3 | Photography & Art Direction | `summit-sealed.jpg` | reserved |
+| Fig 06.3 | Photography & Art Direction | `summit-sealed.jpg` | done |
 | Fig 07.1 | Motion & Broadcast | `index-glide-storyboard.svg` | done |
 | Fig 08.1 | Apparel & Labeling | `labels-exploded.svg` | done |
 | Fig 09.1 | Digital & Co-Branding | `cobrand-lockup.svg` | done |
@@ -73,4 +73,4 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 ## CHANGE LOG
 
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.
-- **v1.1** — Eleven SVG artworks added: slash-lockup.svg, slash-mantra-lockup.svg, lockup-misuse-grid.svg, index-anatomy.svg, topographic-overlay.svg, type-specimen.svg, volume-tiers.svg, zdepth-framing.svg, index-glide-storyboard.svg, labels-exploded.svg, cobrand-lockup.svg. Three photographs (field-vs-studio.jpg, studio-reject.jpg, summit-sealed.jpg) are generated and verified locally but not yet uploaded — the GitHub connector cannot transfer binary JPGs from this environment, so they need a browser upload to assets/img/.
+- **v1.1** — Eleven SVG artworks added: slash-lockup.svg, slash-mantra-lockup.svg, lockup-misuse-grid.svg, index-anatomy.svg, topographic-overlay.svg, type-specimen.svg, volume-tiers.svg, zdepth-framing.svg, index-glide-storyboard.svg, labels-exploded.svg, cobrand-lockup.svg. Three photographs (field-vs-studio.jpg, studio-reject.jpg, summit-sealed.jpg) uploaded to assets/img/ in commit 7922659 via the VPS push.
