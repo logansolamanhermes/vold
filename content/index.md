@@ -73,4 +73,5 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 ## CHANGE LOG
 
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.
+- **v1.2** — Pure static HTML rebuild: every page now carries its full rendered content, navigation, crumbs, pager and footer baked in at build time, with site config and the search index inlined — no runtime fetch of content/_config.json, content/*.md or content/_search.json is needed to read a page. Added `.nojekyll` so the legacy Jekyll deployment can no longer drop underscore-prefixed files.
 - **v1.1** — Eleven SVG artworks added: slash-lockup.svg, slash-mantra-lockup.svg, lockup-misuse-grid.svg, index-anatomy.svg, topographic-overlay.svg, type-specimen.svg, volume-tiers.svg, zdepth-framing.svg, index-glide-storyboard.svg, labels-exploded.svg, cobrand-lockup.svg. Three photographs (field-vs-studio.jpg, studio-reject.jpg, summit-sealed.jpg) uploaded to assets/img/ in commit 7922659 via the VPS push.

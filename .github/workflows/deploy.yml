@@ -24,13 +24,18 @@ jobs:
           python-version: "3.12"
       - name: Rebuild search index
         run: python3 tools/build_search.py
-      - name: Rebuild page shells
+      - name: Rebuild pages (pure static HTML)
         run: python3 tools/build_pages.py
       - name: Assemble site
         run: |
           mkdir -p _site
           cp -r *.html content assets _site/
           cp README.md _site/README.md || true
+          cp .nojekyll _site/.nojekyll
+          test -f _site/.nojekyll
+          test -f _site/content/_config.json
+          grep -q "OVERVIEW & CONTENTS" _site/index.html
+          grep -q "Volume tiers" _site/05-color-volume.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

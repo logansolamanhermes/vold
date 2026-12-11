@@ -24,9 +24,9 @@ content/                Markdown — the source of truth
   _config.json          title, mantra, nav order, groups, links
   _search.json          generated search index
 assets/css/vold.css     design tokens + layout
-assets/js/vold.js       renderer (marked + DOMPurify), nav, TOC, search
+assets/js/vold.js       theme, drawer, search, TOC highlight (content is baked in at build time; no runtime renderer)
 assets/img/             drop artwork here — slots pick it up automatically
-tools/build_pages.py    regenerates the .html shells
+tools/build_pages.py    renders content/*.md into pure static .html pages (no runtime fetch)
 tools/build_search.py   regenerates content/_search.json
 ```
 
@@ -55,7 +55,7 @@ Every figure in the Markdown uses an empty slot that names the exact file it exp
 </div>
 ```
 
-Save the file as `assets/img/<data-asset>` and the runtime swaps the placeholder for the image on next load — no Markdown edit needed. While the file is absent, the slot renders as a labelled placeholder with its reference number, filename and target size.
+Save the file as `assets/img/<data-asset>` and re-run `python3 tools/build_pages.py` — the build swaps the placeholder for the image. While the file is absent, the slot renders as a labelled placeholder with its reference number, filename and target size.
 
 ## Local preview
 
