@@ -97,6 +97,27 @@
       "slug": "09-digital-social",
       "href": "09-digital-social.html",
       "group": "Production"
+    },
+    {
+      "num": "10",
+      "title": "Factory Sourcing Matrix",
+      "slug": "10-factory-sourcing",
+      "href": "10-factory-sourcing.html",
+      "group": "Venture Builder"
+    },
+    {
+      "num": "11",
+      "title": "Launch Budget & Financial Projection",
+      "slug": "11-launch-budget",
+      "href": "11-launch-budget.html",
+      "group": "Venture Builder"
+    },
+    {
+      "num": "12",
+      "title": "Go-To-Market Roadmap",
+      "slug": "12-gtm-roadmap",
+      "href": "12-gtm-roadmap.html",
+      "group": "Venture Builder"
     }
   ]
 }

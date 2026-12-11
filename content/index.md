@@ -7,11 +7,11 @@ file: index.md
 
 This document is the system of record for the VØLD® identity. It is ordered philosophy first, then the mark, then the devices that organise information, then type, colour, image, motion, and the physical object. Anything that appears below the fold of this page is a rule, not a suggestion.
 
-<div class="indexbar"><span>TECHNICAL DATA</span><span class="fill"></span><span>10 SECTIONS</span></div>
+<div class="indexbar"><span>TECHNICAL DATA</span><span class="fill"></span><span>13 SECTIONS</span></div>
 
 ## SYSTEM ARCHITECTURE
 
-Nine sections, each one answerable to a single question. The tenth entry is this page, which is the index that the other nine hang from.
+Twelve sections, each one answerable to a single question. The thirteenth entry is this page, which is the index that the other twelve hang from.
 
 - **01 · Brand Mission & Behavior** — purpose, archetype, three behaviours
 - **02 · Logo & The Slash Icon** — the slash, lockup, mantra integration, misuse
@@ -22,6 +22,9 @@ Nine sections, each one answerable to a single question. The tenth entry is this
 - **07 · Motion & Broadcast** — X-axis friction, Z-depth framing
 - **08 · Apparel & Labeling** — main garment, tagless, hem applications
 - **09 · Digital, Social & Co-Branding** — paid content, disclosure banners
+- **10 · Factory Sourcing Matrix** — China & Vietnam OEM/ODM factories matched to the technical programme
+- **11 · Launch Budget & Financial Projection** — seed capital, unit economics, Q1–Q4 P&L
+- **12 · Go-To-Market Roadmap** — 90-day execution checklist from tech pack to first drop
 
 | § | Section | Governs |
 | --- | --- | --- |
@@ -34,6 +37,9 @@ Nine sections, each one answerable to a single question. The tenth entry is this
 | 07 | Motion & Broadcast | X-axis friction, Z-depth framing |
 | 08 | Apparel & Labeling | Main garment, tagless, hem applications |
 | 09 | Digital, Social & Co-Branding | Paid content, disclosure banners |
+| 10 | Factory Sourcing Matrix | China & Vietnam OEM/ODM factories |
+| 11 | Launch Budget & Financial Projection | Seed, unit economics, Q1–Q4 P&L |
+| 12 | Go-To-Market Roadmap | 90-day execution checklist |
 
 > **System architecture:** *Grid-based broadcast and apparel standards. One clear rule per image; each image labelled with its Fig number.*
 > **Mantra:** *SEALED.*
@@ -72,6 +78,7 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 
 ## CHANGE LOG
 
+- **v1.4** — Venture Builder launch package (Modules 2–4) added after §09: Module 2 Factory Sourcing Matrix (6 verified China & Vietnam manufacturers), Module 3 Launch Budget & Q1–Q4 Financial Projection on $150,000 seed capital, Module 4 Go-To-Market 90-day Roadmap. Brand Identity & Verbal Architecture (§01–§09) unchanged.
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.
 - **v1.3** — Artwork Register now embeds the real image for every artwork: each register row shows a linked thumbnail of its SVG/JPG from assets/img/, with the filename kept as a small caption underneath — no filename-only references.
 - **v1.2** — Pure static HTML rebuild: every page now carries its full rendered content, navigation, crumbs, pager and footer baked in at build time, with site config and the search index inlined — no runtime fetch of content/_config.json, content/*.md or content/_search.json is needed to read a page. Added `.nojekyll` so the legacy Jekyll deployment can no longer drop underscore-prefixed files.
