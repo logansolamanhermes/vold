@@ -1,134 +1,86 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Introduction — VØLD® Brand Standards</title>
-<meta name="description" content="VØLD® brand identity standards framework — a static, dependency-free documentation shell for the Swiss-modernist architectural outerwear identity system.">
-<meta name="theme-color" content="#F6F4EF">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 56'%3E%3Crect width='44' height='56' fill='%23F6F4EF'/%3E%3Cpath d='M30 8 L12 64 H26 L44 8 Z' fill='%230B0B0B' transform='translate(0,-8)'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/base.css">
-<link rel="stylesheet" href="assets/css/docs.css">
+<title>Overview & Contents – VØLD® Brand Identity Guidelines</title>
+<meta name="description" content="VØLD® Brand Identity Guidelines — 00 Overview & Contents. SEALED.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="00 Overview & Contents — VØLD®">
+<meta property="og:description" content="Brand identity guidelines: doctrine, typography, color volume, motion, apparel and digital standards.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/vold.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='22,4 28,4 10,28 4,28' fill='%230b0b0b'/%3E%3C/svg%3E">
 </head>
-<body>
-<a class="skip" href="#content">Skip to content</a>
+<body data-root="" data-page="index" data-title="Overview & Contents">
+<a class="skip" href="#article">Skip to content</a>
 
-<header class="hdr">
-  <a class="hdr__brand" href="index.html">
-    <svg viewBox="0 0 44 56" aria-hidden="true"><path d="M30 0 L12 56 H26 L44 0 Z" fill="currentColor"/></svg>
-    <b>VØLD<sup style="font-size:8px;vertical-align:super">®</sup></b>
-    <span>Brand Standards</span>
-  </a>
-  <div class="hdr__crumb">Brand Standards <span aria-hidden="true">/</span> <b>Introduction</b></div>
-  <div class="hdr__tools">
-    <a class="hbtn hbtn--accent" href="brand/index.html">Manual Sheet <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12 L12 4 M6 4 h6 v6"/></svg></a>
-    <button class="hbtn hbtn--icon" id="railToggle" aria-expanded="false" aria-controls="rail" aria-label="Toggle navigation">
-      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 5h12M2 11h12"/></svg>
-    </button>
-  </div>
+<header class="masthead">
+  <button class="burger" id="burger" aria-label="Open navigation"></button>
+  <a class="brand" id="brand" href="index.html">VØLD<span class="reg">®</span></a>
+  <nav class="top" id="topnav" aria-label="Primary"></nav>
+  <button class="searchbtn" id="searchbtn" aria-label="Search documentation">
+    <span>Search guidelines…</span><kbd>CTRL K</kbd>
+  </button>
+  <div id="socials" style="display:flex;gap:2px"></div>
 </header>
 
 <div class="shell">
-  <nav class="rail" id="rail" aria-label="Documentation">
-    <div class="rail__group">
-      <p class="rail__label">00 — Overview</p>
-      <ul>
-        <li><a href="index.html" aria-current="page"><span class="n">·</span>Introduction</a></li>
-        <li><a href="getting-started.html"><span class="n">·</span>Getting started</a></li>
-      </ul>
+  <aside class="sidebar" id="sidebar" aria-label="Guidelines navigation">
+    <div id="navlist"></div>
+    <div class="sys">
+      <span class="syslabel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.6M12 19v2.6M2.4 12H5M19 12h2.6M5.2 5.2l1.9 1.9M16.9 16.9l1.9 1.9M18.8 5.2l-1.9 1.9M7.1 16.9l-1.9 1.9"/></svg>
+        System
+      </span>
+      <span class="seg" role="group" aria-label="Theme">
+        <button data-set-theme="light" aria-label="Light volume" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.6M12 19v2.6M2.4 12H5M19 12h2.6M5.2 5.2l1.9 1.9M16.9 16.9l1.9 1.9M18.8 5.2l-1.9 1.9M7.1 16.9l-1.9 1.9"/></svg></button>
+        <button data-set-theme="dark" aria-label="Dark volume" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1z"/></svg></button>
+      </span>
     </div>
-    <div class="rail__group">
-      <p class="rail__label">Identity Standards</p>
-      <ul>
-        <li><a href="logo.html"><span class="n">01</span>Logo construction</a></li>
-        <li><a href="color.html"><span class="n">02</span>Color palette</a></li>
-        <li><a href="typography.html"><span class="n">03</span>Typography</a></li>
-        <li><a href="label.html"><span class="n">04</span>Woven neck label</a></li>
-      </ul>
-    </div>
-    <div class="rail__group">
-      <p class="rail__label">Reference</p>
-      <ul>
-        <li><a href="brand/index.html"><span class="n">05</span>Manual sheet ↗</a></li>
-        <li><a href="https://github.com/logansolamanhermes/vold"><span class="n">06</span>Repository ↗</a></li>
-      </ul>
-    </div>
-    <div class="rail__foot">
-      <dt>Edition</dt><dd>01</dd>
-      <dt>Status</dt><dd><a href="getting-started.html#status">Draft</a></dd>
-      <dt>Updated</dt><dd>11.12.2026</dd>
-    </div>
-  </nav>
+  </aside>
 
-  <div class="main">
-    <article class="doc" id="content">
-      <div class="doc__head">
-        <p class="doc__eyebrow"><span class="dot"></span> VØLD® / Brand standards / Ed. 01</p>
-        <h1>Brand standards manual</h1>
-        <p class="doc__lede">The identity system for VØLD® — an architectural GORE-TEX outerwear house. This manual fixes the marks, palette, type and labelling before any garment or page is produced.</p>
+  <main class="main">
+    <div class="col">
+      <div class="crumbs" id="crumbs"></div>
+      <article class="article" id="article">
+        <p class="lede">Loading <code>content/index.md</code>…</p>
+        <noscript><div class="note warn"><span class="notelabel">JavaScript required</span>
+        <p>These pages render their Markdown source at runtime. Enable JavaScript, or read
+        <code>content/index.md</code> directly in the repository.</p></div></noscript>
+      </article>
+      <div class="pager" id="pager"></div>
+      <div class="pagefoot" id="pagefoot"></div>
+    </div>
+
+    <nav class="toc" id="toc" aria-label="On this page">
+      <div class="toclabel">On this page</div>
+      <ol id="toclist"></ol>
+      <div class="tocfoot" id="tocfoot">
+        <a href="https://github.com/logansolamanhermes/vold/issues/new?labels=feedback" target="_blank" rel="noopener">Question? Give us feedback →</a>
+        <a href="https://github.com/logansolamanhermes/vold/blob/main/ASSETS.md" target="_blank" rel="noopener">Artwork register ↗</a>
+        <a href="https://github.com/logansolamanhermes/vold" target="_blank" rel="noopener">Repository ↗</a>
       </div>
+    </nav>
+  </main>
+</div>
 
-      <p class="lead">VØLD® is built on a single tension: engineered protection against a glacial, structural aesthetic. Everything in this system resolves that tension through restraint — a hard geometric mark, three colors, one typeface, and generous white space.</p>
-
-      <p>This document is the source of truth. It is deliberately short. Where a production question is not answered here, the answer is the most austere option available.</p>
-
-      <h2 id="what-this-is">What this framework is</h2>
-      <p>A static, dependency-free documentation shell in the manner of the Nextra docs template — fixed left rail, hairline rules, a single reading column, and an on-page index — rebuilt in plain HTML and CSS so it can be handed to a printer, an engineer or a factory without a build step.</p>
-
-      <p>Two surfaces share one design system:</p>
-      <ul>
-        <li><strong>Standards</strong> — the light documentation shell you are reading, for rules, specifications and implementation notes.</li>
-        <li><strong>Manual sheet</strong> — a dark, print-faithful plate presentation of the same four sections, for review with suppliers and studios.</li>
-      </ul>
-
-      <div class="callout">
-        <span class="callout__label">Content status</span>
-        <p>Structure, palette, type scale and component behaviour are final. The written standards in sections 01–04 are outlines pending copy — each section states what it will govern and what is still open. No approved artwork exists yet; all marks shown are construction studies.</p>
-      </div>
-
-      <h2 id="scope">Scope</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th>Section</th><th>Governs</th><th>Applies to</th><th>Status</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>01 Logo</td><td>Mark geometry, clear space, minimum size, misuse</td><td>Labels, hangtags, print, web</td><td>Construction study</td></tr>
-            <tr><td>02 Color</td><td>Three-color palette, ratios, contrast</td><td>All surfaces</td><td>Locked</td></tr>
-            <tr><td>03 Typography</td><td>Neue Haas Grotesk specimen, scale, setting</td><td>Editorial, labelling, web</td><td>Locked</td></tr>
-            <tr><td>04 Label</td><td>Woven neck label, garment placement</td><td>Production garments</td><td>Spec pending</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2 id="principles">Operating principles</h2>
-      <h3>01 — Structure before surface</h3>
-      <p>Every page and every panel is composed on a grid before color or type is chosen. If a layout needs decoration to work, the layout is wrong.</p>
-      <h3>02 — One accent, used sparingly</h3>
-      <p>Signal Orange is a signal. It marks the thing you must not miss — a section rule, a registration mark, a size indicator. It is never a background for body copy.</p>
-      <h3>03 — Protection reads as precision</h3>
-      <p>GORE-TEX is a technical claim. The identity meets it with tolerances, not texture: exact rules, exact spacing, no gradients, no effects.</p>
-
-      <h2 id="how-to-read">How to read this manual</h2>
-      <p>Specifications are written as rules, not suggestions. Measurements are given in millimetres for print and apparel, and in pixels for screen, with the base unit named. Where a value is marked <code>pending</code>, it is not yet approved and must not be used in production.</p>
-
-      <nav class="docnav" aria-label="Pagination">
-        <a href="getting-started.html"><span>Next</span><b>Getting started →</b></a>
-      </nav>
-    </article>
-
-    <aside class="toc" aria-label="On this page">
-      <p class="toc__label">On this page</p>
-      <ul>
-        <li><a href="#what-this-is">What this framework is</a></li>
-        <li><a href="#scope">Scope</a></li>
-        <li><a href="#principles">Operating principles</a></li>
-        <li><a href="#how-to-read">How to read this manual</a></li>
-      </ul>
-    </aside>
+<div class="searchwrap" id="searchwrap" data-open="false" role="dialog" aria-modal="true" aria-label="Search guidelines">
+  <div class="searchbox">
+    <div class="field">
+      <input id="searchinput" type="search" placeholder="Search guidelines, terms, specs…" autocomplete="off" spellcheck="false">
+      <span class="esc">ESC</span>
+    </div>
+    <div class="results" id="results"></div>
+    <div class="searchfoot"><span>↑ ↓ navigate</span><span>↵ open</span><span>esc close</span><span style="margin-left:auto">VØLD® Index</span></div>
   </div>
 </div>
 
-<script src="assets/js/docs.js" defer></script>
+<script src="assets/js/marked.min.js"></script>
+<script src="assets/js/purify.min.js"></script>
+<script src="assets/js/vold.js"></script>
 </body>
 </html>
